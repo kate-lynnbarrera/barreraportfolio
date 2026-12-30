@@ -53,7 +53,7 @@ From ${data.name} (${data.email})`)
             className={cn('mt-3 w-full h-12 px-3.5 text-base border rounded-lg bg-white', {
               'border-red-400': errors.name
             })}
-            placeholder="Jane Doe"
+            placeholder=""
             aria-invalid={!!errors.name}
             aria-describedby={errors.name ? 'nameError' : undefined}
           />
@@ -77,7 +77,7 @@ From ${data.name} (${data.email})`)
             className={cn('w-full h-12 px-3.5 text-base border rounded-lg bg-white', {
               'border-red-400': errors.email
             })}
-            placeholder="janedoe@email.com"
+            placeholder=""
             aria-invalid={!!errors.email}
             aria-describedby={errors.email ? 'emailError' : undefined}
           />
@@ -103,7 +103,7 @@ From ${data.name} (${data.email})`)
             'border-red-500': errors.message
           })}
           rows={10}
-          placeholder='Message'
+          placeholder=''
           aria-invalid={!!errors.message}
           aria-describedby={errors.message ? 'messageError' : undefined}
         />
@@ -140,7 +140,7 @@ From ${data.name} (${data.email})`)
             <button
               type="submit"
               disabled={isSubmitting} 
-              className="px-5 h-12 rounded-lg bg-[#000] text-[#fff]"
+              className="px-5 h-12 rounded-lg bg-[#000] text-[#fff] hover:bg-[#b23636] transition-all duration-200 hover:scale-[0.98]"
             >
               {isSubmitting ? "Opening..." : "Open Email Draft"}
             </button>

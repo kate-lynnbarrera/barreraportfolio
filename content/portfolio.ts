@@ -1,6 +1,6 @@
 // Replace the example copy and images in this file. Image paths start at public/.
 export const site = {
-  name: 'Brooke',
+  name: 'Barrera',
   title: 'Kate-Lynn Barrera | Interactive Designer',
   description: 'Selected website and app projects by an independent designer.',
   email: 'kkbdesigner2005@gmail.com',
@@ -26,7 +26,7 @@ export const navigation = [
 export const footer = {
   tagline: 'Independent developer working on websites and apps.',
   socials: [
-    { title: 'Email', link: `mailto:${site.email}` },
+    { title: 'Email', link: `mailto:${site.email}` }, { title: 'LinkedIn', link: `https://www.linkedin.com/in/kate-lynn-barrera-35430736a/` }
   ],
   copyright: `© ${site.name}`,
   // Optional HTTPS endpoint from a newsletter service that accepts an email field.

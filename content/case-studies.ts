@@ -14,7 +14,7 @@ const projects: ProjectEntry[] = [
     image: '/images/demo/zoo.jpg',
     url: '#project-gallery',
     overview: [
-      'Within a group of 3, I was responsible for the brand identity and user interface of the app. I used Procreate and Figma to accomplish the work below.',
+      'Within a group of three, I was responsible for the brand identity and user interface of the app. I used Procreate for my illustrative work, and Figma to create a prototype for KDD′s tablet version.',
       { heading: 'The Process' },
       {
     bullets: [
@@ -24,7 +24,7 @@ const projects: ProjectEntry[] = [
     ],
   },
       { heading: 'The Outcome' },
-      'Not enough people know about the mass amounts of water and energy required to power AI data centers, nor the devastation it inflicts in the area they’re built in. In order to resolve this, we must:'
+      'This project strengthened my visual identity skills and transformed Krak’n Down on Data into an app that people can easily identify. I hope to incorporate more of my art into future branding opportunities due to the personality it gave to an otherwise tedious topic. \n \n KDD’s mascot (Krak’n Jack) also predicted the 2026 trend of tech companies turning AI agents into cute mascots to reduce consumer anxiety.'
     ],
     imageGallery: [
       { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }
@@ -33,22 +33,28 @@ const projects: ProjectEntry[] = [
   {
     slug: 'make-you-understand-me',
     title: 'Make You Understand Me',
-    shortDescription: 'Make You Understand Me is a 12 minute documentary made to better understand trans gender-diverse individuals and their relationship with the art they create. \n I used my iPhone 15 to record footage and Adobe Premiere Pro to edit.',
+    shortDescription: 'Make You Understand Me is a 12 minute documentary made to better understand trans gender-diverse individuals and their relationship with the art they create.',
     image: '/images/demo/portal.png',
     url: '#project-gallery',
     overview: [
+      'As the lead director of this film, I was responsible for recording footage, video editing, and sound design. I used an iPhone 15 for footage, and Adobe Premiere Pro for the editing.',
       { heading: 'The Process' },
-      'Create a home for recurring features and help readers find something new to explore.',
+            {
+    bullets: [
+      'Creating a general script with room for authentic improvisation.',
+      'Communicating and balancing schedule conflicts with interviewees.',
+      'Memorizing my tracks after my computer reset twice.',
+    ],
+  },
       { heading: 'The Outcome' },
-      'Use a clear reading order and a set of reusable content layouts that work at different screen widths.',
+      'This project (one of my favorites) got me more comfortable with using Adobe Premiere Pro, pushing through technological issues, and communicating with my interviewees on scheduling, media assets, and more.',
     ],
     imageGallery: [
-      { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }
     ],
   },
   {
-    slug: 'modern-vintage',
-    title: 'Modern Vintage',
+    slug: 'select-illustrations',
+    title: 'Select Illustrations',
     shortDescription: 'A storefront concept with an editorial approach to browsing.',
     image: '/images/demo/vintage.png',
     url: '#project-gallery',
