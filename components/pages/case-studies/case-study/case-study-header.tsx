@@ -14,11 +14,11 @@ export default function CaseStudyHeader({ caseStudy }: {
       <Container>
         <div className='flex flex-col md:flex-row items-start md:items-end justify-between w-full'>
           <div className='flex-col items-start'>
-            <Tag text="Case Study" />
+            <Tag text="Project" />
             <h1 className='mt-8 text-4xl md:text-7xl font-light'>
               {title}
             </h1>
-            <p className='md:max-w-md mt-6 leading-7'>
+            <p className='md:max-w-md mt-6 leading-7 whitespace-pre-line'>
               {description}
             </p>
           </div>

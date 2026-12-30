@@ -35,39 +35,6 @@ const entries: PostEntry[] = [
       'Give the reviewer a working URL and ask them to complete one task without guidance. Use what they do to inform the next edit.',
     ],
   },
-  {
-    slug: 'what-to-check-before-a-site-goes-live',
-    title: 'What to Check Before a Site Goes Live',
-    description: 'A short pre-launch pass for a small website.',
-    image: '/images/demo/workflow.png',
-    readTime: 2,
-    category: categories.process,
-    related: ['a-small-toolkit-for-website-projects', 'making-room-for-real-content'],
-    content: [
-      { heading: 'Open the important links' },
-      'Visit the main pages, follow the contact link, and open a project from the homepage.',
-      { heading: 'Try a narrow screen' },
-      'Check that the menu opens, buttons remain easy to reach, and long text can wrap without forcing the page to scroll sideways.',
-      { heading: 'Check the shared preview' },
-      'Confirm the page title, description, and share image from the final address.',
-    ],
-  },
-  {
-    slug: 'making-room-for-real-content',
-    title: 'Making Room for Real Content',
-    description: 'Designing portfolio layouts with the photos and words visitors will see.',
-    image: '/images/demo/design.png',
-    readTime: 2,
-    category: categories.process,
-    related: ['what-to-check-before-a-site-goes-live'],
-    content: [
-      'The best time to make room for long titles, mixed photos, and uneven descriptions is while a layout is still easy to change.',
-      { heading: 'Use the real material early' },
-      'Add the longest title and the least cooperative image first. Let those examples guide spacing and cropping decisions.',
-      { heading: 'Edit for clarity' },
-      'Lead each card with the project name and a line about what the visitor will see when they open it.',
-    ],
-  },
 ]
 
 const basePosts: Post[] = entries.map((entry) => ({

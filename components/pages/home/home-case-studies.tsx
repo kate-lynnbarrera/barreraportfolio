@@ -18,7 +18,7 @@ export default function HomeCaseStudies({ caseStudies }: {
           className='-left-[640px] top-0 absolute text-[3.8rem] md:text-[8rem] tracking-tighter font-extralight whitespace-nowrap' 
           style={{ x }}
         >
-          {([...Array(6)].map(() => 'Case Studies ✦ ')).join("")}
+          {([...Array(6)].map(() => 'Projects ✦ ')).join("")}
         </motion.div>
         <ul className='grid lg:grid-cols-3 gap-8 md:gap-14 lg:gap-8 w-full'>
           {caseStudies?.map((item) => (

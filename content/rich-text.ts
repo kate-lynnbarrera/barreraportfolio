@@ -5,11 +5,22 @@ export type ContentBlock =
   | { heading: string; level?: 2 | 3 | 4 }
   | { image: string; alt: string }
   | { quote: string; author?: string }
+  | { bullets: string[]}
 
 export function richText(blocks: ContentBlock[]): RichText {
-  return blocks.map((block, index) => {
+  return blocks.flatMap<RichText[number]>((block, index) => {
     const _key = `section-${index + 1}`
-
+    if (typeof block !== 'string' && 'bullets' in block) {
+    return block.bullets.map((text, itemIndex) => ({
+    _key: `${_key}-item-${itemIndex + 1}`,
+    _type: 'block',
+    style: 'normal',
+    listItem: 'bullet',
+    level: 1,
+    children: [{ _type: 'span', text, marks: [] }],
+    markDefs: [],
+  }))
+}
     if (typeof block !== 'string' && 'image' in block) {
       return { _key, _type: 'postImageBlock', url: block.image, alt: block.alt }
     }

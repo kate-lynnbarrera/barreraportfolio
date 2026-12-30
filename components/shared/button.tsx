@@ -8,9 +8,9 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          'bg-zinc-950 text-zinc-100 hover:bg-zinc-900',
+          'bg-zinc-950 text-zinc-100 hover:bg-[#B23636]',
         outline:
-          'border hover:border-zinc-300',
+          'border hover:bg-[#B23636]',
         },
       size: {
         default: 'h-12 px-4 md:px-5 rounded-lg',

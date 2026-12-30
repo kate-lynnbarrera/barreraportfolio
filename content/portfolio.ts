@@ -10,16 +10,16 @@ export const site = {
 }
 
 export const home = {
-  heading: 'Interactive Designer',
-  paragraph: 'I build thoughtful designs and apps for people.',
+  heading: 'Welcome!',
+  paragraph: 'My name is Kate-Lynn Barrera. I’m an interactive designer based in Brick, NJ with a passion for creative leadership, and multidisciplinary storytelling through flexible mediums.',
   image: '/images/demo/portrait.png',
   imageAlt: 'Portrait used in the example portfolio',
-  btnText: 'Case Studies',
+  btnText: 'View Projects',
   btnDestination: '/case-studies',
 }
 
 export const navigation = [
-  { title: 'Case Studies', link: '/case-studies' },
+  { title: 'My Projects', link: '/case-studies' },
   { title: 'Blog', link: '/blog' },
 ]
 
@@ -44,7 +44,7 @@ export const bottomBar = {
 }
 
 export const pageCopy = {
-  caseStudies: { heading: 'Case Studies' },
+  caseStudies: { heading: 'Projects' },
   blog: { heading: 'Blog' },
   contact: { heading: 'Contact' },
   privacy: {

@@ -31,16 +31,6 @@ export function fetchSettings(): Settings {
     subscribeFormPlaceholder: footer.newsletterPlaceholder,
     footerQuickLinks: menuItems([...navigation, { title: 'Contact', link: '/contact' }]),
     footerSocialLinks: menuItems(footer.socials),
-    footerCopyright: footer.copyright,
-    footerLegalLinks: menuItems([
-      { title: pageCopy.privacy.heading, link: '/privacy' },
-      { title: pageCopy.terms.heading, link: '/terms' },
-    ]),
-    enableFootnote: true,
-    footerFootnoteText: 'Theme by',
-    enableFootnoteLink: true,
-    footerFootnoteLinkText: 'James Rea',
-    footerFootnoteLink: 'https://github.com/jamesreaco/next-sanity-theme',
   }
 }
 
@@ -72,7 +62,7 @@ export const fetchPrivacyPage = () => page('privacy', pageCopy.privacy.heading, 
 export const fetchTermsPage = () => page('terms', pageCopy.terms.heading, pageCopy.terms.paragraphs)
 
 export const fetchAllCaseStudies = () => caseStudies
-export const fetchLatestCaseStudies = () => caseStudies.slice(0, 3)
+export const fetchLatestCaseStudies = () => caseStudies.slice(0, 6)
 export const fetchCaseStudyBySlug = (slug: string) => caseStudies.find((project) => project.slug === slug)
 export const fetchAllPosts = () => posts
 export const fetchLatestPosts = () => posts.slice(0, 3)

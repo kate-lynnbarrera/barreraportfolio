@@ -8,36 +8,42 @@ type ProjectEntry = Pick<CaseStudy, 'slug' | 'title' | 'shortDescription' | 'ima
 // Add a new entry with a unique URL slug. List featured projects first.
 const projects: ProjectEntry[] = [
   {
-    slug: 'zoo-project',
-    title: 'Zoo Project',
-    shortDescription: 'A visitor-first site concept for a day at the zoo.',
+    slug: 'krakn-down-on-data',
+    title: 'Krak′n Down on Data',
+    shortDescription: 'Krak’n Down on Data (KDD) is an app meant to educate users about AI data centers through gamified quizzes and rewards.',
     image: '/images/demo/zoo.jpg',
     url: '#project-gallery',
     overview: [
-      'This sample case study shows how to present a project brief, your role, and the finished work.',
-      { heading: 'The brief' },
-      'Give families a quick way to plan a visit, discover what is on, and find practical information from their phones.',
-      { heading: 'The approach' },
-      'Organize the main routes around common visitor questions. Use photography and a compact navigation to make each page easy to scan.',
+      'Within a group of 3, I was responsible for the brand identity and user interface of the app. I used Procreate and Figma to accomplish the work below.',
+      { heading: 'The Process' },
+      {
+    bullets: [
+      'Create an accessible product for anyone in the world to use.',
+      'Educate users on relevant and up-to-date information in one place.',
+      'Provide enrichment for better learning and app longevity.',
+    ],
+  },
+      { heading: 'The Outcome' },
+      'Not enough people know about the mass amounts of water and energy required to power AI data centers, nor the devastation it inflicts in the area they’re built in. In order to resolve this, we must:'
     ],
     imageGallery: [
-      { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' },
+      { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }
     ],
   },
   {
-    slug: 'the-portal',
-    title: 'The Portal',
-    shortDescription: 'An interface concept for a digital publication.',
+    slug: 'make-you-understand-me',
+    title: 'Make You Understand Me',
+    shortDescription: 'Make You Understand Me is a 12 minute documentary made to better understand trans gender-diverse individuals and their relationship with the art they create. \n I used my iPhone 15 to record footage and Adobe Premiere Pro to edit.',
     image: '/images/demo/portal.png',
     url: '#project-gallery',
     overview: [
-      { heading: 'The brief' },
+      { heading: 'The Process' },
       'Create a home for recurring features and help readers find something new to explore.',
-      { heading: 'The approach' },
+      { heading: 'The Outcome' },
       'Use a clear reading order and a set of reusable content layouts that work at different screen widths.',
     ],
     imageGallery: [
-      { url: '/images/demo/portal-detail.webp', alt: 'Additional screen from the Portal project' },
+      { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }
     ],
   },
   {
@@ -53,7 +59,23 @@ const projects: ProjectEntry[] = [
       'Pair a focused collection layout with clear routes to individual items and details.',
     ],
     imageGallery: [
-      { url: '/images/demo/vintage-detail.webp', alt: 'Additional screen from the Modern Vintage project' },
+      { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }
+    ],
+  },
+  {
+    slug: 'modern-vintage',
+    title: 'Modern Vintage',
+    shortDescription: 'A storefront concept with an editorial approach to browsing.',
+    image: '/images/demo/vintage.png',
+    url: '#project-gallery',
+    overview: [
+      { heading: 'The brief' },
+      'Build space for product photography and short stories about the collection.',
+      { heading: 'The approach' },
+      'Pair a focused collection layout with clear routes to individual items and details.',
+    ],
+    imageGallery: [
+      { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }, { url: '/images/demo/zoo-detail.webp', alt: 'Additional screen from the zoo website concept' }
     ],
   },
 ]

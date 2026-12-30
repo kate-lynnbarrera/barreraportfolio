@@ -38,7 +38,7 @@ export default function DesktopNavbar({ settings }: NavbarProps) {
                 className='relative text-lg tracking-tight group'
               >
                 {item.title}
-                <AnimatedUnderline className='-bottom-4'/>
+                <AnimatedUnderline className='-bottom-4 bg-[#B23636]'/>
               </Link>
            </li>
           ))}

@@ -52,8 +52,8 @@ function Menu({ settings, setShowMenu }: {
   return (
     <nav 
       className={cn(
-        'absolute top-16 bottom-0 left-0 h-[100vh] w-[100vw] pt-8 px-6 z-10',
-        'backdrop-blur-sm bg-[#F6F6F1] bg-opacity-[98%]'
+        'absolute top-full left-0 right-0 z-10 px-6 py-6 bg-[#F6F6F1] border-b shadow-lg',
+        'bg-[#F6F6F1]'
       )}
     >
       <ul 

@@ -11,7 +11,7 @@ interface PortableTextEditorProps {
 export default function PortableTextEditor({ data }: PortableTextEditorProps) {
   return (
     <div className={cn(
-      'prose max-w-full prose-img:mt-14 tracking-tight prose-p:text-sm',
+      'prose max-w-full prose-img:mt-14 tracking-tight prose-p:text-sm prose-li:text-sm',
       'prose-headings:font-medium prose-h2:text-3xl prose-h3:text-2xl prose-headings:antialiased prose-headings:mt-8 prose-headings:mb-4',
     )}>
       <PortableText 

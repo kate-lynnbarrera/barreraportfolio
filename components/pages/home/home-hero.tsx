@@ -28,6 +28,7 @@ export default function HomeHero({ ...props }: {
               href={btnDestination}
               variant="default"
               size="default"
+              color="#B23636"
             >
               {btnText}
             </Button>

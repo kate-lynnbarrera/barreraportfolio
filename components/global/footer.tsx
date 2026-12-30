@@ -94,7 +94,7 @@ function FooterLinks({ heading, links }: FooterLinksProps) {
               className="relative tracking-tight group"
             >
               {item.title}
-              <AnimatedUnderline />
+              <AnimatedUnderline className="bg-[#B23636]" />
             </Link>
           </li>
         ))}
@@ -147,21 +147,4 @@ function FooterFootnote(props: FooterFootnoteProps) {
     footerFootnoteLinkText
   } = props
 
-  return (
-    <span className='mt-1 md:mt-0 ml-0 md:ml-1 text-sm tracking-tight'>
-      {footerFootnoteText ?? 'A free and open source theme by'}
-      &nbsp;
-      {enableFootnoteLink && (
-        <a 
-          href={footerFootnoteLink ?? 'https://jamesrea.co'}
-          target='_blank'
-          rel="noopener noreferrer"
-          className='relative font-medium text-[#0e788a] group'
-        >
-          {footerFootnoteLinkText ?? 'James Rea'}
-          <AnimatedUnderline className="-bottom-1.5 bg-[#0e788a]" />
-        </a>
-      )}
-    </span>
-  )
 }
