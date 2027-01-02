@@ -5,18 +5,19 @@ import type { RichText } from '@/types/portable-text/rich-text'
 
 export default function PostHeader({ ...props }: {
   image: string
+  bannerImage?: string
   category: string
   readTime: number
   title: string
   content: RichText
 }) {
 
-  const { image, category, readTime, title, content } = props 
+  const { image, bannerImage, category, readTime, title, content } = props 
 
   return (
     <header className='pb-4'>
       <Image 
-        src={image}
+        src={bannerImage ?? image}
         width={2000}
         height={600}
         alt='Thumbnail Image'

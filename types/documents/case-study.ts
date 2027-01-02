@@ -9,6 +9,7 @@ export type CaseStudy = {
   url: string
   overview: RichText
   imageGallery: CaseStudyGalleryImage[]
+  illustrations?: CaseStudyIllustration[]
   metaTitle: string
   metaDescription: string
   metaKeywords: string
@@ -17,4 +18,13 @@ export type CaseStudy = {
 export type CaseStudyGalleryImage = {
   url: string
   alt: string
+}
+
+export type CaseStudyIllustration = {
+  url: string
+  alt: string
+  title: string
+  description: string
+  width: number
+  height: number
 }

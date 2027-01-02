@@ -1,4 +1,6 @@
+
 "use client"
+
 import Container from '@/components/global/container';
 import { CaseStudy } from "@/types/documents/case-study";
 import { motion, useScroll, useTransform } from "framer-motion";
@@ -14,18 +16,37 @@ export default function HomeCaseStudies({ caseStudies }: {
   return (
     <section className="relative mt-12 md:mt-20 mb-6 md:mb-12 pt-28 md:pt-60 overflow-x-hidden">
       <Container>
-        <motion.div 
-          className='-left-[640px] top-0 absolute text-[3.8rem] md:text-[8rem] tracking-tighter font-extralight whitespace-nowrap' 
+        <motion.div
+          className='-left-[640px] top-0 absolute text-[3.8rem] md:text-[8rem] tracking-tighter font-extralight whitespace-nowrap'
           style={{ x }}
         >
           {([...Array(6)].map(() => 'Projects ✦ ')).join("")}
         </motion.div>
+
         <ul className='grid lg:grid-cols-3 gap-8 md:gap-14 lg:gap-8 w-full'>
-          {caseStudies?.map((item) => (
-            <li key={item._id}>
-              <CaseStudyCard caseStudy={item} />
-            </li>
-          ))}
+          {caseStudies?.map((item) => {
+            const isKDD = item.title.toLowerCase().includes("krak");
+
+            let imagePosition = 'center';
+
+            if (isKDD) {
+              imagePosition = '100% center';
+            }
+
+            if (item.title === "Select Illustrations") {
+              imagePosition = 'right center';
+            }
+
+            return (
+              <li key={item._id}>
+                <CaseStudyCard
+                  caseStudy={item}
+                  imagePosition={imagePosition}
+                  imageScale={isKDD ? 1.15 : 1}
+                />
+              </li>
+            );
+          })}
         </ul>
       </Container>
     </section>

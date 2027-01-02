@@ -5,6 +5,7 @@ export type Post = {
   slug: string
   title: string
   image: string
+  bannerImage?: string
   readTime: number
   author: PostAuthor
   content: RichText

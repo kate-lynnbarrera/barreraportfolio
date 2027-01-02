@@ -7,7 +7,7 @@ export default function CaseStudyHeader({ caseStudy }: {
   caseStudy: CaseStudy
 }) {
 
-  const { title, shortDescription: description, url } = caseStudy
+  const { title, shortDescription: description, url, slug } = caseStudy
 
   return (
     <header className='mt-20 mb-20 -ml-1'>
@@ -22,15 +22,19 @@ export default function CaseStudyHeader({ caseStudy }: {
               {description}
             </p>
           </div>
-          {url && (
-            <Button
-              href={url}
-              variant="outline"
-              size="large"
-            >
-              View Project
-            </Button>
-          )}
+            {url && (
+              <Button
+                href={slug === 'select-illustrations' ? '/' : url}
+                variant="outline"
+                size="large"
+              >
+                {slug === 'select-illustrations'
+                  ? 'Return Home'
+                  : slug === 'make-you-understand-me'
+                    ? 'Watch on YouTube'
+                    : 'View Project'}
+              </Button>
+            )}
         </div>
       </Container>
     </header>

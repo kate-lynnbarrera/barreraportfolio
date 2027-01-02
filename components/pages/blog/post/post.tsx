@@ -10,7 +10,7 @@ import ScrollProgress from '@/components/shared/scroll-progress';
 
 export default function Post({ post }: { post: Post }) {
 
-  const { title, author, content, image, category, readTime, relatedPosts } = post
+  const { title, author, content, image, bannerImage, category, readTime, relatedPosts } = post
 
   return (
     <div className='z-[200] relative h-full bg-[#F6F6F1]'>
@@ -23,6 +23,7 @@ export default function Post({ post }: { post: Post }) {
           <div className='mt-10 flex-[2.2]'>
             <PostHeader 
               image={image}
+              bannerImage={bannerImage}
               category={category.title}
               readTime={readTime}
               title={title}

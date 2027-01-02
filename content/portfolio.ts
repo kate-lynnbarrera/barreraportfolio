@@ -11,20 +11,20 @@ export const site = {
 
 export const home = {
   heading: 'Welcome!',
-  paragraph: 'My name is Kate-Lynn Barrera. I’m an interactive designer based in Brick, NJ with a passion for creative leadership, and multidisciplinary storytelling through flexible mediums.',
-  image: '/images/demo/portrait.png',
-  imageAlt: 'Portrait used in the example portfolio',
+  paragraph: 'My name is Kate-Lynn Barrera. I’m an interactive designer based in Brick, NJ with a passion for creative leadership, storytelling through flexible mediums, and socially conscious work.',
+  image: '/images/demo/coquatrixlogo.webp',
+  imageAlt: 'A drawing of the Coquatrix',
   btnText: 'View Projects',
-  btnDestination: '/case-studies',
+  btnDestination: '/projects',
 }
 
 export const navigation = [
-  { title: 'My Projects', link: '/case-studies' },
+  { title: 'My Projects', link: '/projects' },
   { title: 'Blog', link: '/blog' },
 ]
 
 export const footer = {
-  tagline: 'Independent developer working on websites and apps.',
+  tagline: 'An interactive designer with a focus on socially conscious work.',
   socials: [
     { title: 'Email', link: `mailto:${site.email}` }, { title: 'LinkedIn', link: `https://www.linkedin.com/in/kate-lynn-barrera-35430736a/` }
   ],

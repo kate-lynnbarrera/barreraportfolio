@@ -15,6 +15,12 @@ export default function CaseStudyOverview({ caseStudy }: {
           height={600}
           alt={caseStudy.title}
           className='h-[400px] md:h-[600px] object-cover rounded-xl'
+          style={{
+            objectPosition:
+              caseStudy.title === "Make You Understand Me"
+                ? 'center 10%'
+                : 'center'
+          }}
         />
         <div className='flex-col justify-center relative max-w-4xl mx-auto mt-16 md:my-32'>
           <h2 className='mb-4 text-3xl md:text-4xl font-extralight'>
